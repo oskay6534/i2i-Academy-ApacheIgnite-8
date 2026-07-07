@@ -1,4 +1,4 @@
-# i2i-Academy-ApacheIgnite-1
+# i2i-Academy-ApacheIgnite
 
 This project demonstrates a distributed, in-memory data management solution using **Apache Ignite 3**. It implements a modern Java Thin Client application that connects to a single-node Apache Ignite cluster deployed via Docker to perform dynamic data operations, usage simulations, and advanced querying.
 
